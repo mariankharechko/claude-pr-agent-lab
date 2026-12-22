@@ -5,6 +5,6 @@ A training repository. On every pull request, a GitHub Actions workflow asks Cla
 - Workflow: [.github/workflows/claude-review.yml](.github/workflows/claude-review.yml)
 - Permissions: `contents: read` only
 - Budget: $0.20 per run, 5 minutes
-- Secret required: `CLAUDE_CODE_OAUTH_TOKEN`
+- Secret required: `SECRETFOX`, a token from `claude setup-token`
 
 The code in `src` is a made-up example.

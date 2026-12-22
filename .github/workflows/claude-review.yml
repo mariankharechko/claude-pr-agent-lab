@@ -43,7 +43,7 @@ jobs:
         # An empty folder: no CLAUDE.md, settings or hooks from the PR are loaded.
         working-directory: ${{ runner.temp }}
         env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.SECRETFOX }}
         run: |
           mkdir empty && cd empty
           mark="DIFF-$(openssl rand -hex 16)"
